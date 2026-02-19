@@ -373,7 +373,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-## Author : Merveilles Freeman Djomo Freeman
+## Author : Merveilles Freeman Djomo Touka
 
 **[Freeman Djomo]**  
  [My email adress](djomofreeman1776@gmail.com)  
