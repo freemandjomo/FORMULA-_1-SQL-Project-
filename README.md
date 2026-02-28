@@ -138,7 +138,7 @@ WHERE nationality = 'German';
 ```
 
 #### 2️⃣ Driver List (Sorting)
-*List drivers sorted alphabetically.*
+*List drivers sorted alphabetically*
 
 ```sql
 SELECT forename, surname, url 
